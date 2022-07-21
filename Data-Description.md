@@ -4,7 +4,7 @@ This page summarizes our data available for analysis while explaining the data p
 * Hospitals in Tennessee collect data from patients
 * The Tennessee Department of Health collects, analyzes, and sells hospital discharge data
 
-Summary of the Datasets Available for Analysis 
+**Summary of the Datasets Available for Analysis**
 
 `2019 Hospital Discharge Data`
 
