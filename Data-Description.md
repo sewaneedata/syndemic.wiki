@@ -1,4 +1,4 @@
-This page summarizes the data we analyzed and the data provenance. 
+This page summarizes our data available for analysis while explaining the data provenance.
 
 **Data Provenance**
 * Hospitals in Tennessee collect data from patients
