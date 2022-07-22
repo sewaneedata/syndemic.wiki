@@ -1,1 +1,1 @@
-Problem: 
+The sharing of syringes has led to the spread of HIV, viral hepatitis, substance abuse, and STIs. By analyzing the frequency of syringe-related illnesses in Tennessee hospitals in 2019, we will create an interactive dashboard that will assist in lobbying for more syringe-service programs in the areas of Tennessee that need it the most.
