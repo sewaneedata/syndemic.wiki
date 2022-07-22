@@ -1,1 +1,1 @@
-![Click here](https://drive.google.com/file/d/1MqloxLxLpv0ZYGCPAtlNydRm4C77GOOE/view?usp=sharing)
+[Click here](https://drive.google.com/file/d/1MqloxLxLpv0ZYGCPAtlNydRm4C77GOOE/view?usp=sharing) to view Michigan's one page flyer. 
