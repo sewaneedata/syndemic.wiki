@@ -1,0 +1,1 @@
+[Click here](https://drive.google.com/file/d/1dTY0QYgCxPdnXfULNT_tJ7XFesqND8zi/view?usp=sharing) to view Syndemic's one-page flyer.
