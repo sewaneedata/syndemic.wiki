@@ -2,7 +2,7 @@
 [Click here](https://docs.google.com/presentation/d/1ItvcFAYxpi6Or5XVLaGOdY6HmLy0VGMZJtwFczKH6lk/edit?usp=sharing) to view the presentation. 
 
 ## Proposal
-After reviewing the proposal and meeting with Amber for the first time, we intend to produce the following dashboard that tracks the occurrence of certain ICD-10 codes while also analyzing the relationship between the following: 
+After reviewing the proposal and meeting with Amber for the first time, we intend to produce a dashboard that tracks the occurrence of certain ICD-10 codes while also analyzing the relationship between the following: 
 * Age 
 * Race 
 * Sex
