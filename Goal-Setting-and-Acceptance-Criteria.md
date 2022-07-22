@@ -2,7 +2,7 @@
 [Click here](https://drive.google.com/file/d/1cLDy0NwmuvJHiiTYpz51P2mJrVm1di1F/view?usp=sharing) to view our presentation. 
 
 ## Syndemic's Goal Setting and Acceptance Criteria
-_**End Result Deliverables, Goals, and Criteria:**_
+_**End Result Deliverables, Goals, and Criteria**_
 
 **Dashboard (Basic Goal/MVP):**
 A basic goal of ours is a dashboard which includes but is not limited to graphs plottings the costs spent by the state to treat these communities versus what they could have saved, what assistance each local area is already providing to those in need, a map showing what areas are most in need, and graphs showing the aforementioned factors relating to age, race, sex, length of hospital stay, payer, discharge disposition, and cost.
