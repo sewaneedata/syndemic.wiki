@@ -34,5 +34,5 @@ Bulled, Nicola, et al. “Syndemics and the Biosocial Conception of Health.” S
 Sharma, Subeksha. “The Needle Exchange Program Crisis.” The Public Health Advocate, 2019, https://pha.berkeley.edu/2019/12/01/the-needle-exchange-program-crisis/. 
 
 Welton, Amy et al. “Optimal placement of syringe-exchange programs.” Journal of urban 
-health: bulletin of the New York Academy of Medicine vol. 81,2 (2004): 268-77. doi:10.1093/jurban/jth113
+health: bulletin of the New York Academy of Medicine vol. 81,2 (2004): 268-77. doi:10.1093/jurban/jth113 
 
