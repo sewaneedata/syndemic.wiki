@@ -26,9 +26,13 @@ According to Syndemics and the Biosocial Conception of Health, the authors’ st
 Opposition to syringe exchange programs takes form in different ways. As mentioned in an earlier presentation, one of the grandest goals of our project is to help end the stigma around these programs and addiction. Occasionally, local stigmas about addiction and syringe sharing programs are more prevalent than modern evidence about their effectiveness. According to Subeksha Sharma, author of The Needle Exchange Program Crisis, many opponents of the program fear that by providing needle exchange kits that communities may be enabling drug abuse. Moreover, stigma around addicts has inspired fear in constituents that by putting these clinics in public spaces may actually increase crime; nothing we could find suggested this was true though. This in turn regularly dissuades politicians from supporting the programs despite their benefits due to the damage it could cause to their careers. Even for politicians willing to support the project, federal support has been consistently unreliable in the past. While legal and financial aid has been offered it is often quite limited, or, as in the case with recent presidents, has had no follow through despite official promises of expanded aid. Local stigmas alongside the bloated, complex bureaucracy strangles support that could otherwise bolster the healthcare cause that syringe exchange programs aim to aid (Sharma).
 
 **Works Cited**
+
 “Access to Clean Syringes.” Centers for Disease Control and Prevention, Centers for Disease Control and Prevention, 5 Aug. 2016, https://www.cdc.gov/policy/hst/hi5/cleansyringes/index.html. 
+
 Bulled, Nicola, et al. “Syndemics and the Biosocial Conception of Health.” ScienceDirect, The Lancet, 2017, https://doi.org/10.1016/S0140-6736(17)30003-X. 
+
 Sharma, Subeksha. “The Needle Exchange Program Crisis.” The Public Health Advocate, 2019, https://pha.berkeley.edu/2019/12/01/the-needle-exchange-program-crisis/. 
+
 Welton, Amy et al. “Optimal placement of syringe-exchange programs.” Journal of urban 
 health: bulletin of the New York Academy of Medicine vol. 81,2 (2004): 268-77. doi:10.1093/jurban/jth113
 
