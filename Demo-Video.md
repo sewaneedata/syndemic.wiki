@@ -1,5 +1,5 @@
 ## Video
-Click here to view our dashboard demo video. 
+[Click here](https://drive.google.com/file/d/14EwsMivI-R3k2TmCoTVAFLBy-oqPxTV5/view?usp=sharing) to view our dashboard demo video. 
 
 ## Script
 ### Introduction - Delana Turner
