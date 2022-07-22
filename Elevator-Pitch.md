@@ -1,5 +1,3 @@
-Hi all, my name is ________ and I am a rising (class year) interning with the Sewanee DataLab.
-
 I am working in a group with two other student data analysts to understand how the cost of
 treating syringe-related illnesses such as:
 * endocarditis
